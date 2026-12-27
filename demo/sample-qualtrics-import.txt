@@ -1,0 +1,58 @@
+[[AdvancedFormat]]
+
+[[Block:Paying]]
+
+[[Question:MC:MultipleAnswer]]
+[[ID:q1]]
+Which payment methods have you used in our online shop? Select all that apply.
+[[Choices]]
+Buy now, pay later
+Credit or debit card
+Digital wallet
+Gift card
+Other
+
+[[Question:MC:SingleAnswer]]
+[[ID:q2]]
+Which one was the easiest to use?
+[[Choices]]
+DELETE ME after carry forward is set
+
+[[Question:Matrix]]
+[[ID:q3]]
+How easy or difficult was each part of your last order?
+[[Choices]]
+Choosing a payment method
+Entering my details
+Finding the delivery cost
+[[Answers]]
+Very difficult
+Difficult
+Neither easy nor difficult
+Easy
+Very easy
+
+[[Question:MC:SingleAnswer]]
+[[ID:q4]]
+Did anything almost stop you from finishing your last order?
+[[Choices]]
+Yes
+No
+
+[[Block:Checkout problems]]
+
+[[Question:TE:Essay]]
+[[ID:q5]]
+What almost stopped you?
+
+[[Block:About you]]
+
+[[Question:MC:DropDown]]
+[[ID:q6]]
+What is your age group?
+[[Choices]]
+Under 18
+18 to 34
+35 to 54
+55 or older
+Prefer not to say
